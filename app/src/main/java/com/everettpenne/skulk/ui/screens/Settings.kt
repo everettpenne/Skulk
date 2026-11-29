@@ -68,6 +68,10 @@ fun SettingsScreen(onBack: () -> Unit) {
                     CheckRow(option.label, option == colorScheme) { settings.setColorScheme(option) }
                 }
             }
+            // The suite's look (Uno Launcher's): Standard, Frosted Glass, Hyper Glass, and Reduce Transparency.
+            Group("Look", footer = "The same looks as Uno Launcher. Reduce Transparency draws plain cards instead of glass, in every look.") {
+                com.everettpenne.glass.GlassLookRows(com.everettpenne.glass.rememberGlassLookSetting())
+            }
             Group("Feeds") {
                 SwitchRow(Icons.Rounded.Layers, "Remember selected feed", persistFeed, settings::setPersistFeed)
                 SwitchRow(Icons.Rounded.SwapVert, "Remember sort order", persistSort, settings::setPersistSort)
