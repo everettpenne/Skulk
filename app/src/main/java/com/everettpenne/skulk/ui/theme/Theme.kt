@@ -21,4 +21,4 @@ object Skulk {
 /** [dark] pins the scheme from the Color Scheme setting; null follows the phone. */
 @Composable
 fun SkulkTheme(dark: Boolean? = null, content: @Composable () -> Unit) =
-    GlassTheme(GlassColors(accent = Skulk.accent, red = Skulk.red, green = Skulk.green), dark, content)
+    GlassTheme(GlassColors(accent = Skulk.accent, red = Skulk.red, green = Skulk.green), dark, appearance = com.everettpenne.glass.rememberGlassLookSetting().appearance, content = content)
